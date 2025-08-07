@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.log
+.env
+*.mp3
+*.wav
+*.mp4
+venv/
+.whisper_cache/
+.gtts/
